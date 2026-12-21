@@ -22,8 +22,6 @@ You need Python 3 installed.
 python magic_8_ball.py
 ```
 
-On some systems, use `python3` instead of `python`.
-
 ## Sample output
 
 ```text
